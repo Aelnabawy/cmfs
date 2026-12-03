@@ -5,7 +5,8 @@ __pycache__/
 .venv/
 venv/
 
-# Data and results are never committed: download the data from the original sources (see README)
+# Data and results are not committed: the CVES files are downloaded from PhysioNet (download_cves.py);
+# only the two derived inputs in data_derived/ are part of the repository
 data/
 results/
 out/
@@ -13,6 +14,8 @@ out/
 *.csv
 !analysis/gait_file_checked.csv
 *.xlsx
+!data_derived/*.csv
+!data_derived/*.xlsx
 *.xpt
 *.mat
 

@@ -5,5 +5,6 @@ scikit-learn==1.9.1
 scipy==1.18.1
 statsmodels==0.15.0
 matplotlib==3.11.2
-openpyxl
-shap
+openpyxl==3.1.5
+shap  # version used for the published SHAP contributions was not recorded; pin it when the external SHAP step is re-run
+torch==2.15.0  # CPU build; only needed for latent/ (autoencoder and VAE indices)

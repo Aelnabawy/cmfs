@@ -1,20 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the article below and the software version you used."
-title: "CMFS: Causal Mediation Feature Selection"
-version: 0.2.0
-date-released: 2026-11-10
+title: "CTMFS (formerly CMFS): Causal tiered mediation feature selection"
+version: 0.2.1
+date-released: 2026-12-04
 license: MIT
-# Archived on Zenodo; each release receives its own DOI.
 repository-code: "https://github.com/Aelnabawy/cmfs"
-doi: 10.5281/zenodo.24120435
 abstract: >-
-  Causal Mediation Feature Selection (CMFS) selects diagnostic biomarkers by the share of a
-  disease's effect on a functional outcome that each feature carries, within ordered causal
-  tiers, with cross-fitted discriminant indices and evidence grading of the selected features.
+  Causal tiered mediation feature selection (CTMFS) is a knowledge-guided method that selects
+  biomarkers by the share of a disease's effect on a functional outcome that each feature carries,
+  within ordered causal tiers, with cross-fitted discriminant indices and evidence grading of the
+  selected features.
 keywords:
   - causal mediation
   - feature selection
   - biomarker discovery
+  - robustness
   - stroke
 authors:
   - family-names: El-Nabawy
@@ -23,8 +23,9 @@ authors:
     affiliation: Northumbria University
 preferred-citation:
   type: article
-  title: "CMFS: Causal Mediation Biomarker Discovery Based on Tiered Clinical Selection for Hemisphere-Specific Stroke Classification"
-  status: preprint
+  title: "CTMFS: Causal tiered mediation feature selection for robust discovery of hemisphere-specific biomarkers using cerebral vasoregulation, cognition and gait post-stroke features"
+  status: submitted
+  journal: "Knowledge-Based Systems"
   year: 2026
   authors:
     - family-names: El-Nabawy
@@ -35,7 +36,5 @@ preferred-citation:
     - family-names: Alshabrawy
       given-names: Ossama
       orcid: "https://orcid.org/0000-0002-7293-8511"
-    - family-names: Gonçalves
-      given-names: Teresa
     - family-names: Aslam
       given-names: Nauman
